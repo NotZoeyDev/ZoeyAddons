@@ -1,0 +1,14 @@
+{
+  "name": "dev.zoey.finger-wrap",
+  "displayName": "FingerWrap",
+  "version": "1.0.0",
+  "unity": "2022.3",
+  "description": "Wraps an avatar's fingers around SPS plugs that enter its VRCFury hand sockets, fitted to the plug's thickness and tip. Found under Tools → FingerWrap.",
+  "author": {
+    "name": "Zoey"
+  },
+  "vpmDependencies": {
+    "com.vrchat.avatars": ">=3.10.0",
+    "com.vrcfury.vrcfury": ">=1.1533.0"
+  }
+}
